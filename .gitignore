@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# local media and outputs
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.srt
+*.vtt
+*.orig
+*.npy
+
+# design tooling output
+.taste-skill/
+
+.DS_Store
+Thumbs.db
